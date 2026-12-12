@@ -1,0 +1,22 @@
+"Outcome","Population","Subjects","Response_observations"
+"MoCA","Observed",64,128
+"MoCA","PP",60,120
+"MoCA","MI completed data",76,152
+"GDS","Observed",64,128
+"GDS","PP",60,120
+"GDS","MI completed data",76,152
+"RestNRS","Observed",72,264
+"RestNRS","PP",60,240
+"RestNRS","MI completed data",76,304
+"MoveNRS","Observed",72,264
+"MoveNRS","PP",60,240
+"MoveNRS","MI completed data",76,304
+"IL6","Observed",67,259
+"IL6","PP",60,240
+"IL6","MI completed data",76,304
+"S100b","Observed",67,259
+"S100b","PP",60,240
+"S100b","MI completed data",76,304
+"Abeta","Observed",67,259
+"Abeta","PP",60,240
+"Abeta","MI completed data",76,304

@@ -1,0 +1,6 @@
+"Bonferroni_P","Analysis","Adverse_event","Group_E_n","Group_E_N","Group_E_percent","Group_M_n","Group_M_N","Group_M_percent","Risk_difference_percent","RD_Lower_95CI_percent","RD_Upper_95CI_percent","Fisher_P"
+1,"Current observed safety set","Hypotension",2,32,6.25,4,32,12.5,-6.25,-22.4608909098173,9.55597696526244,0.67186652376983
+0.081989070583789,"Current observed safety set","Nausea and vomiting",3,32,9.375,12,32,37.5,-28.125,-46.4292833054058,-7.32858489535896,0.0163978141167578
+0.520978049458183,"Current observed safety set","Pruritus",1,32,3.125,6,32,18.75,-15.625,-32.3825882015496,0.389818084765894,0.104195609891637
+1,"Current observed safety set","Somnolence",3,32,9.375,6,32,18.75,-9.375,-27.0340470457561,8.44487152647095,0.474122928883754
+1,"Current observed safety set","Delirium",1,32,3.125,4,32,12.5,-9.375,-25.1542039380774,5.32005683900841,0.354670830080666

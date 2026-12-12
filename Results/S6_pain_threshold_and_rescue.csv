@@ -1,0 +1,15 @@
+"Outcome","Time","Group","N","NRS_ge4","Percent"
+"RestNRS","T3","E",32,0,0
+"RestNRS","T3","M",32,0,0
+"RestNRS","T4","E",32,5,15.625
+"RestNRS","T4","M",32,0,0
+"RestNRS","T5","E",32,12,37.5
+"RestNRS","T5","M",32,1,3.125
+"MoveNRS","T3","E",32,22,68.75
+"MoveNRS","T3","M",32,11,34.375
+"MoveNRS","T4","E",32,26,81.25
+"MoveNRS","T4","M",32,19,59.375
+"MoveNRS","T5","E",32,24,75
+"MoveNRS","T5","M",32,18,56.25
+"Any rescue request","Postoperative","E",32,11,34.375
+"Any rescue request","Postoperative","M",32,14,43.75

@@ -1,0 +1,23 @@
+Characteristic,Group E,Group M,t/¦Ö2,P
+Age (years),71.07¡À5.72,72.87¡À5.32,-1.261,0.212
+"Gender, n (%)",,,0.071,0.791
+  Male,12(40.0),11(36.7),,
+  Female,18(60.0),19(63.3),,
+BMI (kg/m2),23.87¡À2.62,23.44¡À1.98,0.718,0.476
+Fasting blood glucose (mmol/L),6.12¡À0.86,5.93¡À0.91,0.817,0.417
+"Glycated hemoglobin (HbA1c), %",6.51¡À0.57,6.49¡À0.48,0.122,0.903
+"ASA classification, n (%)",,,0.739,0.691
+  I,10(33.3),8(26.7),,
+  II,12(40.0),11(36.7),,
+  III,8(26.7),11(36.7),,
+"Education level, n (%)",,,0.324,0.955
+  Illiterate,9(30.0),8(26.7),,
+  Primary school,12(40.0),14(46.7),,
+  Junior high school,4(13.3),4(13.3),,
+  Senior high school and above,5(16.7),4(13.3),,
+"Surgical side, n (%)",,,0.601,0.438
+  Left,17(56.7),14(46.7),,
+  Right,13(43.3),16(53.3),,
+Operation time (min),66.80¡À4.63,65.10¡À4.39,1.46,0.15
+Intraoperative blood loss (mL),173.90¡À25.32,173.83¡À27.03,0.01,0.992
+Intraoperative fluid infusion volume (mL),1038.10¡À77.59,1015.63¡À82.25,1.088,0.281

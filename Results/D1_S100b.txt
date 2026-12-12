@@ -1,0 +1,22 @@
+
+Call:
+
+mitml::testConstraints(qhat = q, uhat = u, constraints = paste0("`", 
+    ns, "`"), method = "D1", df.com = mean(dfs))
+
+Hypothesis test calculated from 50 imputed data sets. The following
+constraints were specified:
+
+                      Estimate Std. Error 
+   `GroupE:TimeT2`:     -0.491      0.108 
+   `GroupE:TimeT3`:     -0.624      0.070 
+   `GroupE:TimeT4`:     -0.254      0.072 
+
+Combination method: D1 
+
+    F.value     df1     df2   P(>F)     RIV 
+     33.987       3  67.970   0.000   0.218 
+
+Hypothesis test adjusted for small samples with df=[72.000010513485]
+complete-data degrees of freedom.
+

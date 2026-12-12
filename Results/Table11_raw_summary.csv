@@ -1,0 +1,5 @@
+"Group","Outcome","N","Mean","SD","Median","Q1","Q3","Min","Max"
+"M","PCIA button presses",32,3.0625,0.715609372628355,3,3,4,2,4
+"E","PCIA button presses",32,2.875,0.65991201759609,3,2,3,2,4
+"M","Rescue analgesic requests",32,0.4375,0.504016128774185,0,0,1,0,1
+"E","Rescue analgesic requests",32,0.34375,0.482558704434814,0,0,1,0,1
